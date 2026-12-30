@@ -147,6 +147,35 @@ img { display:block; }
 .includes-text { margin:12px auto 0; max-width:76ch; text-align:center; text-wrap:balance; font-size:12px; line-height:1.4; color:var(--slate); }
 .includes-text::before { content:""; display:block; width:40px; height:3px; margin:0 auto 8px; border-radius:3px; background:var(--lilac); }
 
+/* Use the space above registration for legible type and evenly spaced sections. */
+.registration-flyer .flyer-inner:not(:has(> .sponsors)) {
+  & > :is(.hero, .details, .format) {
+    display:flex; flex-direction:column; justify-content:center; flex-grow:1;
+  }
+  .hero { padding-block:20px 14px; }
+  .hero-badge { width:90px; }
+  .wm-main { font-size:52px; }
+  .subtitle { font-size:15px; }
+  .rule-title { font-size:17px; margin-bottom:16px; }
+  .detail-grid { grid-template-columns:1fr 1.22fr 1.06fr; }
+  .detail-card { padding:15px 12px; }
+  .detail-card h3 { font-size:12px; }
+  .detail-main { font-size:17px; margin-top:4px; }
+  .detail-sub { font-size:12px; margin-top:5px; }
+  .format { padding-top:26px; }
+  .format .rule-title { margin-bottom:22px; }
+  .flow { margin-bottom:22px; }
+  .flow-num { margin-bottom:12px; }
+  .flow-step h3, .feature h3 { font-size:16px; }
+  .flow-step p, .feature p { font-size:13px; text-wrap:balance; }
+  .feature { padding:14px; }
+  .chip { font-size:11px; }
+  .register { margin-top:26px; }
+  .register-url, .register-url a { font-size:14px; font-weight:500; }
+  .includes-text { margin:0 auto; padding:18px 24px; font-size:13px; }
+  .includes-text::before { display:none; }
+}
+
 @media print {
   * { -webkit-print-color-adjust:exact !important; print-color-adjust:exact !important; }
   html, body { width:8.5in; min-width:0; height:11in; margin:0; padding:0; background:var(--white); }
